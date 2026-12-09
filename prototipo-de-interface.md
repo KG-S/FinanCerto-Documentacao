@@ -97,3 +97,5 @@ O fluxo principal de navegação do FinanCerto ocorre da seguinte maneira:
 O protótipo apresenta a estrutura visual das principais telas do FinanCerto, demonstrando a organização dos elementos e o fluxo de navegação da aplicação.
 
 A interface busca proporcionar uma experiência simples e intuitiva, facilitando o gerenciamento das receitas, despesas e demais informações financeiras do usuário.
+
+FIGMA: https://www.figma.com/site/NNwLwMUDMyHDPHqsRvPthE/Untitled?node-id=0-1&t=JPXuy1dwGaRkPsTB-1
